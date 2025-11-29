@@ -1,0 +1,37 @@
+.navbar {
+  display: flex;
+  align-items: center;   /* aligns image + items on same line */
+  gap: 20px;             /* optional spacing */
+  padding: 10px 20px;
+  background-color:black;
+  color: white;
+}
+    
+.navbar img {
+  height: 50px;          /* adjust size */
+  width: auto;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;             /* spacing between nav items */
+  margin-left: auto;     /* pushes menu items to the right */
+}
+    
+    
+.login{
+    margin: 20px;
+}
+.signup{
+    margin: 20px;
+}
+.home{
+    margin: 20px;
+}
+.logworkout{
+    margin: 20px;
+}
+.workouthistory{
+    margin: 20px;
+}
